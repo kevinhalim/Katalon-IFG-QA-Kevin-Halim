@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>POST &amp; GET</description>
+   <name>Restful API</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>6050b240-801d-44fc-bd62-b717602aca9a</testCaseGuid>
+</TestCaseEntity>

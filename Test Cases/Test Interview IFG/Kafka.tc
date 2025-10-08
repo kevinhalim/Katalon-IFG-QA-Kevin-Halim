@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>com.mycompany.kafka</description>
+   <name>Kafka</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f7882ec2-f9ab-431a-9201-d466f0f4bfb0</testCaseGuid>
+</TestCaseEntity>
